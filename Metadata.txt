@@ -1,0 +1,20 @@
+Team Name: "a really epic name"
+Team Members: Arjun Singh
+Phone Number: 7877780406
+
+Engine Used: Vanilla HTML5 Canvas + JavaScript (No external frameworks or libraries)
+
+Game Description:
+Bombay Guns Exchange (BGE) is a dark, satirical, fast-paced trading simulation game built entirely in vanilla 
+HTML5 Canvas and JavaScript. Set in a dystopian underground arms market, players take on the role of a black-market 
+broker trying to survive daily shifting economies and demanding quotas. Each "day" represents a frantic 60-second 
+auction phase where players must quickly buy procedural weapons—ranging from Antique sidearms to Military-grade 
+rifles—from the global market, competing against seven distinct AI bot traders with unique bidding behaviors. 
+
+Once inventory is acquired, players must sell the weapons to specific buyers like Corporate Security or Rebel Fronts,
+carefully matching weapon types to their desired requirements to maximize profit. Selling the wrong gun type severely 
+penalizes the player's capital, while massive deals yield explosive visual feedback. Earning enough credits allows 
+players to purchase powerful abilities (like Future Peek, Time Freeze, and Bot Lag) to tip the scales in the auction house,
+ or invest in meta-progression assets like a getaway Car or a Safehouse for permanent upgrades. Players must consistently
+  meet daily profit quotas or suffer health penalties, balancing the risk of police raids, market volatility, 
+  and aggressive rival traders to ultimately survive 30 days in the Exchange.

@@ -1,0 +1,16 @@
+CREDITS
+
+Game Created By: 
+coldatnight (Arjun Singh)
+Website: https://thingscolddid.baby/
+
+Engine: 
+Custom Vanilla HTML5 Canvas & JavaScript
+
+Fonts Used (All provided via Google Fonts):
+- "Prompt" - Designed by Cadson Demak
+- "Share Tech Mono" - Designed by Carrois Apostrophe
+- "Rajdhani" - Designed by Indian Type Foundry
+
+Sound Effects:
+Synthesized procedurally using customized Web Audio API oscillators.
